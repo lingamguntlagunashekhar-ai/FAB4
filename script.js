@@ -1,0 +1,1 @@
+const PASS='1234';function login(){if(p.value===PASS){login.style.display='none';vault.style.display='block';t.value=localStorage.getItem('notes')||'';}else alert('Wrong password');}function save(){localStorage.setItem('notes',t.value);alert('Saved');}
